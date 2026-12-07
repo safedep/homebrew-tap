@@ -6,19 +6,19 @@ cask "vet@edge" do
     end
   end
 
-  version "2.0.0-alpha.20261203173710"
+  version "2.0.0-alpha.20261207081844"
 
   on_macos do
-    sha256 "2624368cd9e66f6472cbc24f490e68541b6aeaaec053e12451443707eb597bf1"
+    sha256 "63940aa73048d75c3035c5cdbac672f6d3d7cac13e0ba0088dac329b02afd75b"
     url "https://github.com/safedep/vet/releases/download/v#{version}/vet_Darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "57dfc1b7e7c9dacc4d58931548e76007801e89430dd183139df2ba8229fbadc8"
+      sha256 "a0f4709f192124e5c8594722d6c5e8cb3d23a27b62d22762aa3d75aa89b627ea"
       url "https://github.com/safedep/vet/releases/download/v#{version}/vet_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1b6e3b0a428dfcc27c86d027a74041ea1078006a49d4aa8d54e815e05f71625d"
+      sha256 "c6bae0d50a331b493f2a6c72cf064fb2bca1397bdef5330670c665925b1bf391"
       url "https://github.com/safedep/vet/releases/download/v#{version}/vet_Linux_x86_64.tar.gz"
     end
   end
