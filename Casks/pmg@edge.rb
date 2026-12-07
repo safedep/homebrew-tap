@@ -6,19 +6,19 @@ cask "pmg@edge" do
     end
   end
 
-  version "0.37.0-edge.1"
+  version "0.38.0-edge.1"
 
   on_macos do
-    sha256 "fe7aa8e31446aac890a17c2b35f649993ee9985acb2d31115d359addb41f0e72"
+    sha256 "6bef15b1921f7324ea200931822370fe9b4f51b92c70403cf585b6688ea1d6c5"
     url "https://github.com/safedep/pmg/releases/download/v#{version}/pmg_Darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "bb14c5e42d61e0bc63da34d3ddce1d18fcc61a300f54c4d9f3ad8f735805058c"
+      sha256 "abfdf56a6d3336ce392d5717240ace03414402020ecac652a562f3fb026fd8b1"
       url "https://github.com/safedep/pmg/releases/download/v#{version}/pmg_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aeda5014effd6b48c50836d2fbc47907d5ead3e25a03fad230f5316b562581d6"
+      sha256 "82e826411b150cb1f5b4e6e661ad2fb2f8eae58ce8dae65f0be904f597ff9e7c"
       url "https://github.com/safedep/pmg/releases/download/v#{version}/pmg_Linux_x86_64.tar.gz"
     end
   end
