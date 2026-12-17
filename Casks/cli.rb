@@ -6,19 +6,19 @@ cask "cli" do
     end
   end
 
-  version "0.14.2"
+  version "0.15.0"
 
   on_macos do
-    sha256 "7449e9779f1ee04472cfff160b3ec5e3a9c7938ad014cc9ca1d151760eff45e8"
+    sha256 "a339a96276ed7c8080ff6d1d229676534a0f89b71f288f0843cb58f5267cfbe5"
     url "https://github.com/safedep/cli/releases/download/v#{version}/cli_Darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "65ff2281a8e3d4db0e2ccec55eef9240d050ac2bc621f8633543787ea7701abe"
+      sha256 "0a1c8d157cb4e79e9fe7db4d57c51fb108c9e8404c82d3a29df2fd13335b21bc"
       url "https://github.com/safedep/cli/releases/download/v#{version}/cli_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0fc66b698e1b48c694504a3d91802862bdcd4fb56c96f691737fc529730a6361"
+      sha256 "453bdeba97e5fe72b02ccecd62a9baf776c08f77f7102843b3b20f32ca80871c"
       url "https://github.com/safedep/cli/releases/download/v#{version}/cli_Linux_x86_64.tar.gz"
     end
   end
